@@ -1,0 +1,6 @@
+{
+  "name": "Solstice Horizon",
+  "description": "Open-world 3D racing game with realistic PBR lighting, dynamic time of day, sculpted vehicles, drift zones, speed traps, stunt jumps, and coastal-alpine highways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
