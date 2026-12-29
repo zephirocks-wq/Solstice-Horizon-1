@@ -5,6 +5,8 @@ import { CARS, type HudSnapshot, PAINT_SWATCHES } from './game/types';
 import { Hud } from './components/Hud';
 import { WorldMapModal } from './components/WorldMapModal';
 import { GaragePanel } from './components/GaragePanel';
+import { PWAInstallButton } from './components/PWAInstallButton';
+import { OfflineIndicator } from './components/OfflineIndicator';
 
 const INITIAL_HUD: HudSnapshot = {
   mode: 'title',
@@ -135,6 +137,7 @@ export default function App() {
                 <Car className="w-4 h-4 text-amber-400" />
                 Garage
               </button>
+              <PWAInstallButton />
             </div>
 
             <div className="hud-panel rounded-lg px-4 py-2.5 flex items-center gap-4">
@@ -262,6 +265,8 @@ export default function App() {
           onFastTravel={(x, z, angle) => engineRef.current?.fastTravel(x, z, angle)}
         />
       )}
+
+      <OfflineIndicator />
     </div>
   );
 }

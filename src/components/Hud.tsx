@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import type { HudSnapshot, TimeOfDayPreset } from '../game/types';
 import { Minimap } from './Minimap';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface HudProps {
   hud: HudSnapshot;
@@ -313,6 +314,7 @@ export function Hud({
             >
               {hud.muted ? <VolumeX className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
             </button>
+            <PWAInstallButton compact />
           </div>
         )}
       </div>
